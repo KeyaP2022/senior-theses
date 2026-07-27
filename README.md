@@ -1,7 +1,9 @@
-# Senior Theses
+# Senior Theses — Keya Patel
 
-## Mathematics Thesis
-[Math Thesis-Keya Patel-May 1 2026.pdf](Math%20Thesis-Keya%20Patel-May%201%202026.pdf)
+Two undergraduate theses completed at Bryn Mawr College, May 2026.
 
-## Cities Thesis
-[Keya Patel - City B398 - Senior Thesis - Final](Keya%20Patel%20-%20City%20B398%20-%20Senior%20Thesis%20-%20Final.pdf)
+## Mathematics (Honors)
+[Math Thesis](Math%20Thesis-Keya%20Patel-May%201%202026.pdf) — [topic here]
+
+## Cities
+[Cities Thesis](Keya%20Patel%20-%20City%20B398%20-%20Senior%20Thesis%20-%20Final.pdf) — Urban forestry and environmental resilience
